@@ -1,5 +1,12 @@
 'use client';
 
+/*
+useMutation in TanStack React Query is a hook used for performing server-side effects,
+such as creating, updating, or deleting data. Unlike useQuery,
+which is for fetching data, useMutation is designed for actions that modify data on the server.
+
+*/
+
 import { useParams } from 'next/navigation';
 import { useQuery, useMutation } from '@tanstack/react-query';
 import { scrapeService } from '@/services/scrape';

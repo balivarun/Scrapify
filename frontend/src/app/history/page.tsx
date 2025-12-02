@@ -1,5 +1,10 @@
 'use client';
 
+/* useQuery Hook: This is the core hook for fetching data.
+It takes a unique queryKey for identification and a queryFn containing the data fetching logic (e.g., an HTTP GET request).
+It returns an object containing the fetched data, loading status (isPending), and any error that might occur.
+*/
+
 import { useQuery } from '@tanstack/react-query';
 import { scrapeService } from '@/services/scrape';
 import {
